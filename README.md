@@ -1,54 +1,58 @@
-# Ductile AI: a safe AI companion for any business
+# Ductile AI: the work done by hand, taken over safely
 
-**Ductile AI is an AI companion for your business.** It answers your questions from your live systems, and it takes over the jobs you do by hand, safely and for good.
+**Ductile AI gives every business an AI worker, AnnE.** She answers questions from your live systems, and she takes over the work your people do by hand: safely, the same way every time, and for good.
 
-You talk to it in plain words. Ask a question and it reads your apps right now and comes back with the answer and the evidence. Describe a job and it writes a step-by-step plan, shows you a test run on sample data, and waits for your approval. From that day on the job runs itself, the same way every time, across the apps you already use, and reports what it did. Your passwords and keys stay locked in a vault. Nothing important happens without a person saying yes. Every run leaves a clear record.
+You talk to her in plain words. Ask a question and she reads your apps right now and comes back with the answer and the figures behind it. Describe the work and she writes a step-by-step plan, shows it running on sample data, and waits for your yes. From then on it runs by itself across the apps you already use, and tells you what it did. Passwords and keys stay locked in a vault. Nothing important happens without a person saying yes. Every run leaves a record.
 
-It fits a business of any shape and size: a one-person shop, an agency, a clinic, a distributor, a finance team, a utility. More than 3,000 apps and more than 100,000 actions are built in, and more are on the way. Free to start; paid plans from $19 a month, billed yearly.
+It fits a business of any shape and size: a one-person shop, an agency, a clinic, a distributor, a finance team, a utility, a global enterprise. More than 4,000 apps and more than 250,000 actions are built in, and more are on the way. Start with a 14-day trial; plans from $19 a month, billed yearly.
 
 ---
 
-## AI changed everything. The daily work did not move.
+## The background: AI moved fast. The daily work did not.
 
-In two years, AI went from a demo to something every business is told it needs. It writes, reads, answers and summarises. Everyone says your competitors already use it. Some do.
+In two years AI went from a demo to something every business is told it needs. It writes, reads, answers and summarises, often better than the people asking it to.
 
-Yet inside most businesses, the working day looks the same as before. The same order is typed into three systems. Unpaid invoices are chased by hand every Monday. The month-end report is rebuilt from exports nobody trusts. The tools got smarter. The work stayed where it was.
+Walk into most businesses on a Monday morning, though, and the working day looks the way it did before. The same order is typed into three systems. Unpaid invoices are chased by hand. The month-end report is rebuilt from exports nobody trusts. A new starter waits two days for their accounts, and a leaver keeps theirs for two weeks.
+
+None of this is a big project. Each piece is an hour here, four hours there. Add it up and it is most of a person's week, every week, spent moving facts from one screen to another. Four hours every Monday is more than 200 hours a year: five working weeks, gone to copying.
 
 ## Why the work stayed where it was
 
-Ask a business owner, an operations manager or a finance lead. You hear the same three answers.
+Ask a business owner, an operations manager or a finance lead why AI has not touched this work yet. The same three answers come back.
 
-**"I don't know where to start."** The demos show a chatbot. My problem is a process with eleven steps, four systems and a person who has to approve it halfway through.
+**"I don't know where to start."** The demos show a chatbot. The real problem is a process with eleven steps, four systems and a person who has to approve it halfway through.
 
-**"I don't trust it."** An AI that is brilliant on Monday and confidently wrong on Tuesday cannot go near the invoices. Nobody can tell me what it will do next time, or why it did what it did last time.
+**"I don't trust it."** An AI that is brilliant on Monday and confidently wrong on Tuesday cannot go near the invoices. Nobody can say what it will do next time, or why it did what it did last time.
 
-**"I'm afraid of what it can reach."** To do the work it needs my Stripe key, my Google Workspace admin login and my customers' details. Pasting those into a prompt or a config file is how a business ends up in the news.
+**"I'm afraid of what it can reach."** To do the work it needs the Stripe key, the Google Workspace admin login and the customers' details. Pasting those into a prompt or a config file is how a business ends up in the news.
 
-So the bold ones bring in someone technical, install a code editor and connect an AI assistant to their tools. It works, for that person, while they sit at the keyboard. Everyone else waits. Waiting is also a decision. It costs a salary a month.
+So the bold ones bring in someone technical, install a code editor and connect an AI assistant to their tools. It works, for that person, while they sit at the keyboard. Everyone else waits. Waiting is a decision too, and it is paid for in those five working weeks a year, for every piece of work left as it was.
 
 ## The problem in one picture
 
 ```mermaid
 flowchart TD
-    B["A business of any shape and size<br/>with a job done by hand every day"]
-    B --> Q{"How do we use AI for this?"}
+    B["A business of any shape and size<br/>with work done by hand every day"]
+    B --> Q{"How can AI take this on?"}
 
     Q -->|"Bring in someone technical"| T["Today's AI coding tools"]
     Q -->|"Nobody technical available"| W["Wait"]
 
     T --> I["Code editor and terminal<br/>a language the owner does not speak"]
     T --> G["Version control<br/>branches, commits, merges, conflicts"]
-    T --> P["Prompts as source code<br/>change one word, get a different job"]
+    T --> P["Prompts as source code<br/>change one word, get different work"]
     T --> A["AI alignment<br/>does what it guessed, not what you meant;<br/>confident when wrong; changes with each model update"]
-    T --> S["No safe test mode<br/>runs on your live payments, live inbox, real customers;<br/>keys pasted into a config file"]
+    T --> S["No safe test mode<br/>runs on live payments, live inboxes, real customers;<br/>keys pasted into a config file"]
 
     I & G & P & A & S --> K["Works only while the technical person<br/>is at the keyboard"]
     K --> R["The rest of the business still<br/>types the order into three places"]
     W --> R
-    R --> C["The cost: a salary a month,<br/>and one wrong step that cannot be undone"]
+    R --> C["The cost: weeks of copying a year,<br/>and one wrong step that cannot be undone"]
 ```
 
-### A real example
+### An example many businesses will recognise
+
+*An illustration, not a customer: the people are invented, the pattern is not.*
 
 A distributor with forty staff and one bookkeeper. Every Monday she exports the unpaid invoices from the accounting software, pastes them into a spreadsheet, writes a reminder to every customer more than thirty days late, and notes each one in the CRM. Four hours, every week.
 
@@ -56,38 +60,38 @@ Her nephew is good with computers. He installs an AI coding assistant, connects 
 
 - **Week two.** It chases a customer who paid on Friday. The prompt said "over thirty days" but not "and still unpaid". Nobody can find the sentence to fix it.
 - **Week four.** The AI model behind the assistant is updated. The emails come out in a different tone, and one goes to the wrong person. The nephew is back at university.
-- **Week five.** The bookkeeper finds the accounting software's API key in a plain text file on the shared drive. That is where the assistant reads it from.
+- **Week five.** The bookkeeper finds the accounting software's key in a plain text file on the shared drive. That is where the assistant reads it from.
 
 She goes back to four hours every Monday. Without anyone saying so, the business decides that AI is for other people.
 
-The same story plays out at a hospital's prior-authorisation desk, a utility's outage room, an agency's month-end close and a one-person shop's order book. Different words, same problem.
+The same pattern plays out at a hospital's prior-authorisation desk, a utility's outage room, an agency's month-end close and a one-person shop's order book. Different words, same problem.
 
-### Why today's AI tools are hard for non-technical people
+### Why today's AI tools are hard for people who are not developers
 
 | Hurdle | What it means day to day |
 |---|---|
-| **Code editor and terminal** | The work happens in a programmer's editor and a command line. The person who knows the job has never opened either, and should not have to. |
-| **Version control** | Every change is a commit on a branch that has to be merged. Git takes programmers years to master. For an operations manager it is a wall. |
-| **Prompts as source code** | The job lives in a sentence. Change "over thirty days" to "thirty days or more" and a different set of customers gets emailed. Nothing warns you. |
-| **AI alignment** | The model does the task it guessed, not always the one you meant. It sounds confident when it is wrong. It changes when the vendor ships a new version, without telling you. |
+| **Code editor and terminal** | The work happens in a programmer's editor and a command line. The person who knows the work has never opened either, and should not have to. |
+| **Version control** | Every change is a commit on a branch that has to be merged. Programmers take years to master it. For an operations manager it is a wall. |
+| **Prompts as source code** | The work lives in a sentence. Change "over thirty days" to "thirty days or more" and a different set of customers gets emailed. Nothing warns you. |
+| **AI alignment** | The model does the task it guessed, not always the one you meant. It sounds confident when it is wrong, and it changes when the vendor ships a new version. |
 | **No safe test mode** | An assistant connected to your tools runs on live systems from day one: real invoices, real inboxes, real customers. One wrong step is a sent email or a charged card. |
 | **Secrets** | To do the work, the assistant needs your keys. They end up in prompts, config files and chat logs, where a leak becomes a headline. |
 
-None of this is a criticism of those tools. They are excellent for the people they were built for: developers. The problem is that the people who own the work are not developers, and the work will not wait.
+None of this is a criticism of those tools. They are excellent for the people they were built for: developers. The people who own the work are not developers, and the work will not wait for them to become developers.
 
 ## Enter Ductile AI
 
-Ductile is the word engineers use for pipe that bends without breaking. Flexible enough to follow the way your business really works. Hardened so it does not crack under pressure. Sealed so nothing leaks. Built to carry a flow for years without anyone watching it.
+Ductile is the word engineers use for pipe that bends without breaking. Flexible enough to follow the way a business really works. Hardened so it does not crack under pressure. Sealed so nothing leaks. Built to carry a flow for years without anyone watching it.
 
-That is what your AI companion is made of: **ductile process pipes** for your business goals and the daily work beneath them. AI at the start of the pipe, where understanding is needed. Fixed, hardened steps along its length, where trust is needed. A person at the valve, wherever the consequences are real.
+That is what AnnE builds: **ductile process pipes** for the work beneath your business goals. AI at the start of the pipe, where understanding is needed. Fixed, hardened steps along its length, where trust is needed. AI inside a step only where judgement is needed, and named in the plan. A person at the valve, wherever the consequences are real.
 
 ```mermaid
 flowchart LR
-    Y["You describe the job<br/>in plain words, in a browser"] --> M["Your companion understands it, once<br/>a plan with every step named,<br/>based on your business and the app vendors' own docs"]
+    Y["You describe the work<br/>in plain words, in a browser"] --> M["AnnE plans it<br/>every step named, each one a real action<br/>from the app maker's own documentation"]
     M --> X["Test run on sample data<br/>nothing connected, nothing at risk"]
     X --> O{"A person approves"}
-    O -->|yes| F["Fixed steps run every day<br/>no AI at run time<br/>the same result, every time"]
-    V["Vault<br/>keys locked away, tied to the machine,<br/>handed to a step only while it runs"] -.-> F
+    O -->|yes| F["Fixed steps run from then on<br/>AI only in the steps named for it<br/>the same path, every time"]
+    V["Vault<br/>keys locked away,<br/>handed to a step only while it runs"] -.-> F
     F --> H{"Important step?<br/>send · pay · delete · control a device"}
     H -->|"a named person says yes"| D["Done once<br/>running twice is safe"]
     H -->|no| D
@@ -96,59 +100,89 @@ flowchart LR
 
 Here is how it feels from your side of the desk.
 
-**You describe the job in plain words.** "Every Monday, find invoices more than thirty days overdue, write a polite reminder for each, and list them for me." No editor. No code. No flowchart. A browser and a sentence, typed or spoken.
+**You describe the work in plain words.** "Every Monday, find invoices more than thirty days overdue and still unpaid, write a polite reminder for each, and list them for me." No editor. No code. No flowchart. A browser and a sentence, typed or spoken.
 
-**Your companion understands it, once.** In seconds you get a complete plan with every step named. It never invents a step: it works from what it knows about your business and from each app vendor's own documentation, so every step is a real action on a real system. You read it the way you would read a new starter's plan, and change a word if one is wrong.
+**AnnE understands it, once.** You get a complete plan with every step named. She never invents a step: she works from what she knows about your business and from each app maker's own documentation, so every step is a real action on a real system. You read it the way you would read a new starter's plan, and change a word if one is wrong.
 
-**You watch it run on sample data.** Nothing is connected. Nothing is at risk. You see exactly what would happen.
+**You watch it run on sample data.** Nothing is connected. Nothing is at risk. You see exactly what would happen, row by row.
 
-**You approve.** From then on the thinking is done. The job runs as fixed steps every Monday, the same way. Run it four hundred times and you get the same result four hundred times, because no AI model makes decisions at run time.
+**You approve.** From then on the thinking is done. The work runs as fixed steps, the same way every time. Where a step needs judgement, such as reading an email or sorting a request, that step is named in the plan, and it is the only place AI is used.
 
-**Your passwords and keys never leave the vault.** Every key is locked in a vault, tied to the machine that uses it, and handed to a step only while that step runs. The plan, the AI and the record see names, never secrets.
+**Passwords and keys never leave the vault.** Every key is locked in a vault and handed to a step only while that step runs. The plan, the AI and the record see names, never secrets.
 
 **Nothing important happens without a person.** Anything that sends a message, moves money, deletes data or controls a device waits for a named person to say yes. Running a step twice is safe by design: it will not charge twice, send twice or write the same row twice.
 
 **Every run tells you what it did**, step by step, in words the person who asked can read and words an auditor can read. Repeatable. Traceable. Boring, on purpose.
 
-**And it is cheap to run**, because the expensive part, the thinking, happened once. Paid plans from $19 a month, billed yearly.
+**And it costs little to run**, because the expensive part, the thinking, happened once. Plans from $19 a month, billed yearly.
+
+## Before and after
+
+| The work | Done by hand | With AnnE |
+|---|---|---|
+| A paid order | Typed into the shop, the accounts and the team's sheet | Entered once, by the shop; the invoice and the day's total follow |
+| Overdue invoices | Exported, pasted, chased one email at a time | A list of reminders, sent after one yes |
+| The month-end report | Rebuilt from exports every month | The same figures, read live, on the same slides |
+| A new member or starter | Added to each tool by someone who remembers | Added everywhere the moment they pay or are hired |
+| A leaver | Accounts left open until someone notices | Closed the day they leave, after IT says yes |
 
 ## Ask it anything about your business
 
-Your companion answers one-off questions the same way it runs jobs: it goes to your real systems, right now, and comes back with the answer and where it came from.
+AnnE answers one-off questions the same way she runs the work: she goes to your real systems, right now, and comes back with the answer and where it came from.
 
-- *"How much is unpaid across Stripe and Xero this morning?"* It reads both, adds it up, and shows the invoices behind the number.
-- *"Which orders placed this week have not shipped?"* It reads Shopify and the carrier, and lists them.
-- *"What does this supplier's price page say today?"* It fetches the page at the address you give and reads it back.
-- *"Who joined since Monday, and did they pay?"* It reads Whop or Paddle and the member list.
+- *"How much is unpaid across Stripe and Xero this morning?"* She reads both, adds it up, and shows the invoices behind the number.
+- *"Which orders placed this week have not shipped?"* She reads Shopify and the carrier, and lists them.
+- *"What does this supplier's price page say today?"* She fetches the page at the address you give and reads it back.
+- *"Who joined since Monday, and did they pay?"* She reads Whop or Paddle and the member list.
 
-A question is read-only: nothing is changed, and every answer carries its evidence. If you like the answer, one click turns the question into a job that runs every morning.
+A question is read-only: nothing is changed, and every answer carries its evidence. If you like the answer, one click turns the question into a workflow that sends it every morning.
 
 ## Everyday things it does
 
 - **Reads the web for you.** Point it at a page, a price list, a public register or a competitor's catalogue. It fetches the page now, reads it, and hands the facts to the next step or to you.
-- **Keeps your second brain.** Everything you tell it about your business, every document you give it and every answer it has already given stay with your business. Answers come from your facts, not from the internet's guesses, and cite where each fact came from.
-- **Writes the email and sends it.** A reminder, a quote, a weekly summary, drafted from your data and sent through Gmail to the right person, after you approve.
-- **Tells the team.** A line in Slack or Microsoft Teams when an order lands, a payment fails or a job finishes. A message on WhatsApp, Telegram or by text when it matters more.
+- **Keeps your second brain.** What you tell AnnE about your business and what she answers stay with your business. Answers come from your facts, not from the internet's guesses.
+- **Writes the email and sends it.** A reminder, a quote, a weekly summary, written from your data and sent through Gmail or Outlook to the right person.
+- **Tells the team.** A line in Slack or Microsoft Teams when an order lands, a payment fails or a workflow finishes. A message on WhatsApp, Telegram or by text when it matters more.
 - **Fills the spreadsheet.** Rows into Excel or Google Sheets, the month-end sheet rebuilt from live figures, a table you can hand to finance.
 - **Makes the deck and the document.** A Monday summary in Google Slides, a report in Google Docs, a PDF for the customer, built from the same facts every time.
 
 ## What is built in today
 
-- **3,000+ apps and 100,000+ actions**: Salesforce, Stripe, Shopify, HubSpot, Google Workspace, Xero, QuickBooks, ClickUp, Slack, Microsoft Teams and many more. Every action is built from the app maker's own API definition and documentation.
-- **Five ways a job can start**: a webhook from another system, a form someone fills in, a change in an app, a schedule, or a question you ask.
-- **Runs where you need it**: in our cloud, or inside your own network when the data must not leave.
+| Built in | What it does for the work |
+|---|---|
+| **4,000+ apps** | Salesforce, HubSpot, Stripe, Shopify, QuickBooks, Xero, NetSuite, SAP, Snowflake, Google Workspace, Microsoft 365, Slack, Zoom, Zendesk, Jira, ServiceNow, ClickUp, Paddle, Whop, Obsidian and thousands more. |
+| **250,000+ actions** | Read a record, create one, update it, send a message, move a file, cancel a subscription, restart a server. Each one is built from the app maker's own API definition and documentation. |
+| **More on the way** | An app not listed yet is still within reach: AnnE builds its steps from its published API, or connects through general-purpose REST, SOAP, GraphQL and database connectors. |
+| **Starts on its own** | When a record changes in an app, a webhook arrives, a hosted form is sent, a question is asked, or the schedule says so. |
+| **Runs where the data must stay** | In Ductile AI's cloud, or on runners inside your own network when the data must not leave it. |
 
-## Three Mondays
+## Five Mondays
 
-**The shop.** *"When a Shopify order is paid, create the invoice in Xero and post the day's total to #sales at 6 p.m."* Nobody types the order twice. Finance stops asking.
+*Examples, not customer quotes. Every app and action in them is in the catalogue today.*
 
-**The agency.** *"Every Monday, find invoices over 30 days late, draft a polite reminder in Gmail for each, and list them in ClickUp for me."* The reminders go out. The owner reads one line in Teams: *3 sent, $4,200 outstanding.*
+**The shop.** Every paid order was typed again into Xero, and someone added up the day's sales by hand.
+*"When a Shopify order is paid, create the invoice in Xero, and post the day's total to #sales at 6 p.m."*
+Nobody types an order twice. Finance stops asking for the total, because it arrives on its own.
 
-**The membership business.** *"When someone pays on Whop or Paddle, add them to the Google Workspace group, drop a welcome note in their Obsidian folder, and tell me on Slack."* Onboarding takes zero minutes, forever.
+**The agency.** Late invoices were chased when somebody remembered, which was usually too late.
+*"Every Monday, find invoices more than 30 days late and still unpaid, write a polite reminder for each, list them in ClickUp, and wait for my yes before sending."*
+The owner reads one line in Teams, *3 reminders ready, $4,200 outstanding*, says yes, and the reminders go out.
+
+**The membership business.** New members waited for someone to add them to the group and send the welcome.
+*"When someone pays on Whop or Paddle, add them to the Google Workspace group, put a welcome note in their Obsidian folder, and tell me on Slack."*
+A member is in within a minute of paying, at 3 a.m. as at 3 p.m.
+
+**The finance team.** Month-end meant three exports, a spreadsheet and a deck rebuilt by hand.
+*"On the first working day of each month, take last month's bookings from Salesforce and revenue from NetSuite, fill the month-end sheet in Google Sheets, build the summary slides, and send them to the CFO once the controller approves."*
+The figures come from the systems, not from copies of them. The controller reviews instead of rebuilding.
+
+**IT and people operations.** A leaver's accounts stayed open until someone noticed.
+*"When BambooHR marks someone as leaving, suspend their Google Workspace account, remove them from Slack, Zoom and GitHub, move their files to their manager, and ask the IT lead before anything is deleted."*
+Access ends the day the person leaves. Nothing is deleted without a named person's yes, and the record shows who said it.
 
 ## Forms you can put on your own website
 
-Every form is hosted for you at `https://<your-label>-forms.ductileai.com/<slug>` and starts a process the moment it is sent. Four samples are in [`forms/`](forms/).
+Every form is hosted for you at `https://<your-label>-forms.ductileai.com/<slug>` and starts a workflow the moment it is sent. Four samples are in [`forms/`](forms/).
 
 **Embed it with one line.** The script places the form in your page, sizes it to fit, and passes `utm_*` tags through as hidden fields:
 
@@ -174,8 +208,8 @@ Add your website to the form's allowed list first, or the page will refuse to lo
 
 ## Start with one Monday
 
-Go to [ductileai.com](https://www.ductileai.com), start free, and give AnnE one job you do by hand every week. Ten minutes later it is running. Paid plans from $19 a month, billed yearly, and the first job costs nothing to set up.
+Go to [ductileai.com](https://www.ductileai.com), start a 14-day trial, and give AnnE one piece of work done by hand every week. Plans from $19 a month, billed yearly.
 
-**[ductileai.com](https://www.ductileai.com)** · [3,000+ apps](https://www.ductileai.com/product/apps/) · [for consultants](https://www.ductileai.com/consultants/) · [@ductileai](https://github.com/ductileai)
+**[ductileai.com](https://www.ductileai.com)** · [4,000+ apps](https://www.ductileai.com/product/apps/) · [for consultants](https://www.ductileai.com/consultants/) · [@ductileai](https://github.com/ductileai)
 
 <sub>© 2026 Ductile AI. Available now at ductileai.com.</sub>
