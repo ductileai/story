@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 700" width="720" height="700" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">How the work is taken over</title>
+<desc id="d">Five stages from top to bottom, with two points where a person says yes: describe the work in plain words; AnnE plans it, every step named; see it run on sample data with nothing connected; a person says yes; fixed steps run the same way every time, with AI only in the steps named for it; before anything that sends, pays, deletes or controls a device, a named person says yes; a record of every run. Side notes: keys stay in the vault; running twice is safe.</desc>
+<rect x="30" y="20" width="410" height="72" rx="14" fill="#0b5fbf" fill-opacity="0.06"/>
+<rect x="30" y="20" width="410" height="72" rx="14" fill="none" stroke="#0b5fbf" stroke-width="1.5"/>
+<circle cx="68" cy="56.0" r="18" fill="#0b5fbf"/>
+<text x="68" y="62.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="102" y="52.0" font-size="20" font-weight="650" fill="#0b111a" text-anchor="start">Describe the work</text>
+<text x="102" y="75.0" font-size="15" font-weight="400" fill="#3c4654" text-anchor="start">in plain words, in a browser</text>
+<rect x="30" y="118" width="410" height="72" rx="14" fill="#0b5fbf" fill-opacity="0.06"/>
+<rect x="30" y="118" width="410" height="72" rx="14" fill="none" stroke="#0b5fbf" stroke-width="1.5"/>
+<circle cx="68" cy="154.0" r="18" fill="#0b5fbf"/>
+<text x="68" y="160.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="102" y="150.0" font-size="20" font-weight="650" fill="#0b111a" text-anchor="start">AnnE plans it</text>
+<text x="102" y="173.0" font-size="15" font-weight="400" fill="#3c4654" text-anchor="start">every step named</text>
+<rect x="30" y="216" width="410" height="72" rx="14" fill="#0b5fbf" fill-opacity="0.06"/>
+<rect x="30" y="216" width="410" height="72" rx="14" fill="none" stroke="#0b5fbf" stroke-width="1.5"/>
+<circle cx="68" cy="252.0" r="18" fill="#0b5fbf"/>
+<text x="68" y="258.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="102" y="248.0" font-size="20" font-weight="650" fill="#0b111a" text-anchor="start">See it run on sample data</text>
+<text x="102" y="271.0" font-size="15" font-weight="400" fill="#3c4654" text-anchor="start">nothing connected, nothing at risk</text>
+<rect x="30" y="314" width="410" height="50" rx="25.0" fill="#12864a"/>
+<path d="M60 339.0 l6 6 l11 -12" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="345.5" font-size="19" font-weight="650" fill="#ffffff" text-anchor="start">A person says yes</text>
+<rect x="30" y="390" width="410" height="96" rx="14" fill="#0b5fbf" fill-opacity="0.06"/>
+<rect x="30" y="390" width="410" height="96" rx="14" fill="none" stroke="#0b5fbf" stroke-width="1.5"/>
+<circle cx="68" cy="438.0" r="18" fill="#0b5fbf"/>
+<text x="68" y="444.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="102" y="423.0" font-size="20" font-weight="650" fill="#0b111a" text-anchor="start">Fixed steps run</text>
+<text x="102" y="446.0" font-size="15" font-weight="400" fill="#3c4654" text-anchor="start">the same way, every time</text>
+<text x="102" y="467.0" font-size="15" font-weight="400" fill="#3c4654" text-anchor="start">AI only in the steps named for it</text>
+<rect x="30" y="512" width="410" height="70" rx="26" fill="#12864a"/>
+<path d="M60 547.0 l6 6 l11 -12" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="544.0" font-size="19" font-weight="650" fill="#ffffff" text-anchor="start">A named person says yes</text>
+<text x="102" y="565.0" font-size="14.5" font-weight="400" fill="#ffffff" text-anchor="start">before it sends, pays, deletes or controls a device</text>
+<rect x="30" y="608" width="410" height="72" rx="14" fill="#0b5fbf" fill-opacity="0.06"/>
+<rect x="30" y="608" width="410" height="72" rx="14" fill="none" stroke="#0b5fbf" stroke-width="1.5"/>
+<circle cx="68" cy="644.0" r="18" fill="#0b5fbf"/>
+<text x="68" y="650.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="102" y="640.0" font-size="20" font-weight="650" fill="#0b111a" text-anchor="start">A record of every run</text>
+<text x="102" y="663.0" font-size="15" font-weight="400" fill="#3c4654" text-anchor="start">what it did, step by step</text>
+<line x1="235.0" y1="95" x2="235.0" y2="108" stroke="#7c8591" stroke-width="2"/>
+<path d="M229.0 107 L241.0 107 L235.0 115 Z" fill="#7c8591"/>
+<line x1="235.0" y1="193" x2="235.0" y2="206" stroke="#7c8591" stroke-width="2"/>
+<path d="M229.0 205 L241.0 205 L235.0 213 Z" fill="#7c8591"/>
+<line x1="235.0" y1="291" x2="235.0" y2="304" stroke="#7c8591" stroke-width="2"/>
+<path d="M229.0 303 L241.0 303 L235.0 311 Z" fill="#7c8591"/>
+<line x1="235.0" y1="367" x2="235.0" y2="380" stroke="#7c8591" stroke-width="2"/>
+<path d="M229.0 379 L241.0 379 L235.0 387 Z" fill="#7c8591"/>
+<line x1="235.0" y1="489" x2="235.0" y2="502" stroke="#7c8591" stroke-width="2"/>
+<path d="M229.0 501 L241.0 501 L235.0 509 Z" fill="#7c8591"/>
+<line x1="235.0" y1="585" x2="235.0" y2="598" stroke="#7c8591" stroke-width="2"/>
+<path d="M229.0 597 L241.0 597 L235.0 605 Z" fill="#7c8591"/>
+<line x1="440" y1="412" x2="476" y2="412" stroke="#7c8591" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="480" y1="392" x2="480" y2="432" stroke="#0b5fbf" stroke-width="3" stroke-linecap="round"/>
+<text x="492" y="407" font-size="15" font-weight="650" fill="#0b111a" text-anchor="start">Keys stay in the vault</text>
+<text x="492" y="427" font-size="14" font-weight="400" fill="#3c4654" text-anchor="start">handed to a step while it runs</text>
+<line x1="440" y1="464" x2="476" y2="464" stroke="#7c8591" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="480" y1="444" x2="480" y2="484" stroke="#0b5fbf" stroke-width="3" stroke-linecap="round"/>
+<text x="492" y="459" font-size="15" font-weight="650" fill="#0b111a" text-anchor="start">Running twice is safe</text>
+<text x="492" y="479" font-size="14" font-weight="400" fill="#3c4654" text-anchor="start">each step is done once</text>
+</svg>

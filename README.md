@@ -76,12 +76,10 @@ That is what AnnE builds: **ductile process pipes** for the work beneath your bu
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.png">
-    <img src="assets/how-it-works-light.png" width="400" alt="A workflow on the canvas of OpenDuct's studio, read from top to bottom. It starts when someone fills in a form. Then one step for each stage: describe the work, in plain words; AnnE plans it, every step named; test on sample data, nothing connected; an approval step, a person says yes to the plan and its test run; fixed steps run, the same every time; a second approval step, a named person agrees before anything is sent, paid or deleted; a record of every run, saving what it did. Then the end.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
+    <img src="assets/how-it-works-light.svg" width="830" alt="How it works, top to bottom. 1: Describe the work, in plain words, in a browser. 2: AnnE plans it, every step named. 3: See it run on sample data, nothing connected, nothing at risk. Then a person says yes. 4: Fixed steps run, the same way, every time, with AI only in the steps named for it; keys stay in the vault and are handed to a step while it runs; running twice is safe, each step is done once. Then a named person says yes before it sends, pays, deletes or controls a device. 5: A record of every run, what it did, step by step.">
   </picture>
 </p>
-
-<p align="center"><em>The flow, drawn as a workflow in <a href="https://github.com/openductile/openduct">OpenDuct</a>, Ductile AI's open-source engine: each stage is a step, and the two approvals are approval steps. An illustration, not AnnE's screen; <a href="assets/how-it-works.workflow.yaml">the workflow file</a>.</em></p>
 
 Here is how it feels from your side of the desk.
 
