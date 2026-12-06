@@ -81,6 +81,17 @@ That is what AnnE builds: **ductile process pipes** for the work beneath your bu
   </picture>
 </p>
 
+<p align="center"><em>And the same flow as steps on a canvas:</em></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/as-a-workflow-dark.png">
+    <img src="assets/as-a-workflow-light.png" width="400" alt="The same flow drawn on the canvas of OpenDuct's studio, read from top to bottom: it starts when someone fills in a form; then one step for each stage - describe the work, AnnE plans it, test on sample data, a person says yes (an approval step), fixed steps run, a named person agrees before anything is sent, paid or deleted (an approval step), and a record of every run.">
+  </picture>
+</p>
+
+<p align="center"><em>Drawn as a workflow in <a href="https://github.com/openductile/openduct">OpenDuct</a>, Ductile AI's open-source engine: each stage is a step, and the two approvals are approval steps. An illustration, not AnnE's screen; <a href="assets/as-a-workflow.yaml">the workflow file</a>.</em></p>
+
 Here is how it feels from your side of the desk.
 
 **You describe the work in plain words.** "Every Monday, find invoices more than thirty days overdue and still unpaid, write a polite reminder for each, and list them for me." No editor. No code. No flowchart. A browser and a sentence, typed or spoken.
