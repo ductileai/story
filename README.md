@@ -28,27 +28,16 @@ Ask a business owner, an operations manager or a finance lead why AI has not tou
 
 So the bold ones bring in someone technical, install a code editor and connect an AI assistant to their tools. It works, for that person, while they sit at the keyboard. Everyone else waits. Waiting is a decision too, and it is paid for in those five working weeks a year, for every piece of work left as it was.
 
-## The problem in one picture
+## The problem in short
 
-```mermaid
-flowchart TD
-    B["A business of any shape and size<br/>with work done by hand every day"]
-    B --> Q{"How can AI take this on?"}
+A business of any shape and size has work done by hand every day. How can AI take it on? Today there are two ways in.
 
-    Q -->|"Bring in someone technical"| T["Today's AI coding tools"]
-    Q -->|"Nobody technical available"| W["Wait"]
+| The way in | What it takes | Where it ends |
+|---|---|---|
+| **Bring in someone technical** | AI coding tools: a code editor and a terminal, version control, prompts that act as source code, results that can differ from what was meant, no safe test mode | Works only while that person is at the keyboard |
+| **Nobody technical available** | No one to set it up | Wait |
 
-    T --> I["Code editor and terminal<br/>a language the owner does not speak"]
-    T --> G["Version control<br/>branches, commits, merges, conflicts"]
-    T --> P["Prompts as source code<br/>change one word, get different work"]
-    T --> A["AI alignment<br/>does what it guessed, not what you meant;<br/>confident when wrong; changes with each model update"]
-    T --> S["No safe test mode<br/>runs on live payments, live inboxes, real customers;<br/>keys pasted into a config file"]
-
-    I & G & P & A & S --> K["Works only while the technical person<br/>is at the keyboard"]
-    K --> R["The rest of the business still<br/>types the order into three places"]
-    W --> R
-    R --> C["The cost: weeks of copying a year,<br/>and one wrong step that cannot be undone"]
-```
+Either way, the rest of the business still types the order into three places. The cost: weeks of copying a year, and one wrong step that cannot be undone.
 
 ### An example many businesses will recognise
 
@@ -85,18 +74,14 @@ Ductile is the word engineers use for pipe that bends without breaking. Flexible
 
 That is what AnnE builds: **ductile process pipes** for the work beneath your business goals. AI at the start of the pipe, where understanding is needed. Fixed, hardened steps along its length, where trust is needed. AI inside a step only where judgement is needed, and named in the plan. A person at the valve, wherever the consequences are real.
 
-```mermaid
-flowchart LR
-    Y["You describe the work<br/>in plain words, in a browser"] --> M["AnnE plans it<br/>every step named, each one a step<br/>that exists for that app"]
-    M --> X["Test run on sample data<br/>nothing connected, nothing at risk"]
-    X --> O{"A person approves"}
-    O -->|yes| F["Fixed steps run from then on<br/>AI only in the steps named for it<br/>the same path, every time"]
-    V["Vault<br/>keys locked away,<br/>handed to a step only while it runs"] -.-> F
-    F --> H{"Important step?<br/>send · pay · delete · control a device"}
-    H -->|"a named person says yes"| D["Done once<br/>running twice is safe"]
-    H -->|no| D
-    D --> L["The record<br/>what it did, step by step,<br/>readable by the owner and the auditor"]
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.png">
+    <img src="assets/how-it-works-light.png" width="400" alt="A workflow on the canvas of OpenDuct's studio, read from top to bottom. It starts when someone fills in a form. Then one step for each stage: describe the work, in plain words; AnnE plans it, every step named; test on sample data, nothing connected; an approval step, a person says yes to the plan and its test run; fixed steps run, the same every time; a second approval step, a named person agrees before anything is sent, paid or deleted; a record of every run, saving what it did. Then the end.">
+  </picture>
+</p>
+
+<p align="center"><em>The flow, drawn as a workflow in <a href="https://github.com/openductile/openduct">OpenDuct</a>, Ductile AI's open-source engine: each stage is a step, and the two approvals are approval steps. An illustration, not AnnE's screen; <a href="assets/how-it-works.workflow.yaml">the workflow file</a>.</em></p>
 
 Here is how it feels from your side of the desk.
 
