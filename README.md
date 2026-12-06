@@ -4,7 +4,7 @@
 
 You talk to her in plain words. Ask a question and she reads your apps right now and comes back with the answer and the figures behind it. Describe the work and she writes a step-by-step plan, shows it running on sample data, and waits for your yes. From then on it runs by itself across the apps you already use, and tells you what it did. Passwords and keys stay locked in a vault. Nothing important happens without a person saying yes. Every run leaves a record.
 
-It fits a business of any shape and size: a one-person shop, an agency, a clinic, a distributor, a finance team, a utility, a global enterprise. It works with the apps the business already runs, and its own databases and files, in Ductile AI's cloud or inside the business's own network. Start with a 14-day trial; plans and prices are on the [pricing page](https://www.ductileai.com/pricing/).
+It fits a business of any shape and size: a one-person shop, an agency, a clinic, a distributor, a finance team, a utility, a global enterprise. It works with popular apps the business already runs, and its own databases and files, in Ductile AI's cloud or inside the business's own network. Start with a 14-day trial; plans and prices are on the [pricing page](https://www.ductileai.com/pricing/).
 
 ---
 
@@ -150,7 +150,7 @@ A question is read-only: nothing is changed, and every answer carries its eviden
 
 | Built in | What it does for the work |
 |---|---|
-| **The apps already in use** | Work moves between the apps the business already runs, and its own databases and files. Examples: Salesforce, HubSpot, Stripe, Shopify, QuickBooks, Xero, NetSuite, Snowflake, Google Workspace, Microsoft Teams, Slack, Zoom, Zendesk, Jira and ServiceNow. The [apps page](https://www.ductileai.com/product/apps/) lists them all. |
+| **Popular apps already in use** | Work moves between popular apps the business already runs, and its own databases and files. Examples: Salesforce, HubSpot, Stripe, Shopify, QuickBooks, Xero, NetSuite, Snowflake, Google Workspace, Microsoft Teams, Slack, Zoom, Zendesk, Jira and ServiceNow. The [apps page](https://www.ductileai.com/product/apps/) lists them all. |
 | **Ready-made steps** | Read a record, create one, update it, send a message, move a file. Where an app's maker publishes its API, a step can also call any operation of that API. |
 | **More on the way** | An app not listed yet can still be reached: through the general-purpose REST, SOAP, GraphQL and database steps, or through steps AnnE writes from the app's published API. |
 | **Starts on its own** | When a record changes in an app, a webhook arrives, a hosted form is sent, a question is asked, or the schedule says so. |
@@ -210,6 +210,6 @@ Add your website to the form's allowed list first, or the page will refuse to lo
 
 Go to [ductileai.com](https://www.ductileai.com), start a 14-day trial, and give AnnE one piece of work done by hand every week. Plans and prices are on the [pricing page](https://www.ductileai.com/pricing/). To run workflows for free on your own machines, there is [OpenDuct](https://github.com/openductile/openduct), Ductile AI's open-source project.
 
-**[ductileai.com](https://www.ductileai.com)** · [the apps it works with](https://www.ductileai.com/product/apps/) · [for consultants](https://www.ductileai.com/solutions/consultants/) · [@ductileai](https://github.com/ductileai)
+**[ductileai.com](https://www.ductileai.com)** · [popular apps it works with](https://www.ductileai.com/product/apps/) · [for consultants](https://www.ductileai.com/solutions/consultants/) · [@ductileai](https://github.com/ductileai)
 
 <sub>© 2026 Ductile AI. Available now at ductileai.com.</sub>
